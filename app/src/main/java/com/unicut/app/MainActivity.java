@@ -1,5 +1,5 @@
 package com.unicut.app;
-import android.app.*;import android.os.*;import android.graphics.Color;import android.view.*;import android.widget.*;import android.database.Cursor;import android.text.InputType;import java.util.*;
+import android.app.*; import android.content.Intent.*;import android.os.*;import android.graphics.Color;import android.view.*;import android.widget.*;import android.database.Cursor;import android.text.InputType;import java.util.*;
 public class MainActivity extends Activity {
  EditText sw,sh,n,kerf,margin,rows; TextView output; UniDb db; String lastResult=""; String pendingCsv=""; static final int REQ_CSV=704; int blue=Color.rgb(26,105,180);
  TextView txt(String s){TextView t=new TextView(this);t.setText(s);t.setTextColor(Color.rgb(22,43,70));t.setTextSize(16);t.setPadding(0,9,0,4);return t;}
